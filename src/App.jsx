@@ -6,7 +6,7 @@ import { createBrowserRouter } from 'react-router-dom'
 import Layout from './components/Layout/Layout'
 import NotFound from './components/NotFound/NotFound'
 import MealDetails from './Pages/MealDetails'
-import Category from './Pages/category'
+import Category from './Pages/Category'
 import { RouterProvider } from 'react-router-dom'
 let routers=createBrowserRouter([
   {path:'/' , element:<Layout/>,children:[
